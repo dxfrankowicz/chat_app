@@ -1,0 +1,2 @@
+C:/Users/Damian/IdeaProjects/chat_app/android/app/.cxx/Debug/2vr3h3p1/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/Damian/IdeaProjects/chat_app/android/app/.cxx/Debug/2vr3h3p1/x86_64/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "550612298054",
+    "project_id": "chat-6f3cb",
+    "storage_bucket": "chat-6f3cb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:550612298054:android:8175371709e88c30549d47",
+        "android_client_info": {
+          "package_name": "pl.damianfrankowicz.chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADReXpXDeYZxWx4DklFaTBSitOz5GgaLs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
